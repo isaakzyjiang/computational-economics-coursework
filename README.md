@@ -14,7 +14,7 @@ Each `.Rmd` is the source; the matching `.md` is the rendered version with outpu
 
 ## Notes
 
-- The bonus sheet is my submission from July 2025, lightly cleaned up. Sheets 1 to 4 were re-implemented in December 2026, after the course; they are not official solutions.
+- The bonus sheet is my submission from July 2025, lightly cleaned up. Sheets 1 to 4 were written with AI assistance (Claude) in December 2026, after the course; they are not official solutions.
 - Course material (problem sheets, slides, videos) is not included. Tasks are only paraphrased.
 - `data/persons.csv` is made-up data.
 
